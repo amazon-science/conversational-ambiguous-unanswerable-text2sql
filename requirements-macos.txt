@@ -142,7 +142,7 @@ tqdm>=4.66
 traitlets>=5.13
 transformers>=4.25,<5.0
 typer==0.12.5
-urllib3==1.26.18
+urllib3==2.6.3
 wandb==0.12.21
 wasabi==0.10.1
 wcwidth==0.2.12
