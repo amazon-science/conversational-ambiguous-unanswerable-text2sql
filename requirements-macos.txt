@@ -109,7 +109,7 @@ PyYAML==6.0.1
 rapidfuzz==3.2.0
 referencing==0.35.1
 regex==2023.10.3
-requests==2.31.0
+requests==2.33.0
 responses==0.18.0
 rich==12.6.0
 rouge_score==0.1.2
