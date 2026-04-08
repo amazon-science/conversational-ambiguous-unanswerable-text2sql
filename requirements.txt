@@ -146,7 +146,7 @@ torch==1.12.1
 torchvision==0.13.1
 tqdm==4.66.1
 traitlets==5.13.0
-transformers==4.20.1
+transformers==5.0.0rc3
 typer==0.4.2
 typing_extensions==4.15.0
 tzdata==2025.3
