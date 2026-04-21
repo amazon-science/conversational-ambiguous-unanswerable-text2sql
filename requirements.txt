@@ -108,7 +108,7 @@ PyQt5-Qt5==5.15.18
 PyQt5_sip==12.17.2
 pytest==7.4.3
 python-dateutil==2.8.2
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 python-Levenshtein==0.21.1
 pytz==2023.3.post1
 PyYAML==6.0.1
